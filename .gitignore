@@ -1,0 +1,20 @@
+node_modules/
+dist/
+build/
+.env
+.cache/
+coverage/
+*.log
+.DS_Store
+
+# Hardhat
+blockchain/cache/
+blockchain/artifacts/
+blockchain/typechain-types/
+
+# IDE
+.idea/
+.vscode/
+
+# Playwright temp
+Photos/_tmp_*
